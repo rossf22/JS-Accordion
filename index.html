@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="accordion.css">
 
   <!-- Load the JavaScript file -->
-
+<script src="accordion.js" defer></script>ri
 
 </head>
 
@@ -28,11 +28,11 @@
       <section class="accordion">
 
         <!-- Accordion Section 1 -->
-        <button>
-          ▸ HTML
+        <button class="accordion-button">
+          <span class="accordion-arrow">▸</span> HTML
         </button>
 
-        <div>
+        <div class="accordion-content">
 
           <p>HTML is the part of a webpage that gives everything structure. Without it, a webpage is basically just a pile of digital nothing.</p>
           <p>HTML was designed to organize content, not make things pretty. It is the skeleton, not the fashion designer.</p>
@@ -68,6 +68,15 @@
           <p>JavaScript was created in just 10 days, but has grown into one of the most widely used languages in the world.</p>
           <p>JavaScript is incredibly powerful, but it also has a long history of confusing people, surprising people, and occasionally making developers question their life choices.</p>
           
+        </div>
+
+        <button class="accordion-button">
+          <span class="accordion-arrow">▸</span>
+          About Me
+        </button>
+
+        <div class="accordion-content">
+          <p>My name is Ross Farhi and I am a senior at the University of Cincinnati. I am studying graphic design and I work for UC Athletics as an intern.</p>
         </div>
 
       </section>

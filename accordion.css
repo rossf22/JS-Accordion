@@ -13,7 +13,7 @@
 .accordion-button {
   font-size: 1.25rem; /* Size of the button text */
   font-weight: bold;
-  color: black;
+  color: rgb(255, 34, 34);
   text-align: left;
   padding: 1rem 0.5rem; /* Space inside the button */
   background-color: #eeeeee; /* Background color of the button */
@@ -34,14 +34,14 @@
 .accordion-arrow {
   display: inline-block; /* Allows arrow to behave more like a block for animation */
   margin-right: 0.5rem; /* Adds space between the arrow and text */
-  transition: all 0.3s ease; /* Speed of arrow rotation animation */
+  transition: all 0.6s ease; /* Speed of arrow rotation animation */
 }
 
 
 /* Rotate arrow when open
 ----------------------------------*/
 .accordion-button.open .accordion-arrow {
-  transform: rotate(90deg); /* Rotates arrow 90 degrees when accordion is open */
+  transform: rotate(450deg); /* Rotates arrow 90 degrees when accordion is open */
 }
 
 
@@ -57,6 +57,7 @@
   border-bottom-left-radius: 1rem; /* Rounds the bottom corners */
   border-bottom-right-radius: 1rem; /* Rounds the bottom corners */
   transition: all 0.5s ease; /* Speed of open/close animation */
+  font-size: 1.5rem;
 }
 
 
@@ -78,7 +79,7 @@
 /* Basic page styles
 ----------------------------------*/
 body {
-  background-color: cornsilk; /* Background color for the whole page */
+  background-color: rgb(240, 240, 239); /* Background color for the whole page */
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
